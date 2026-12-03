@@ -1,0 +1,13 @@
+class Solution {
+public:
+    int maxCount(int m, int n, vector<vector<int>>& ops) {
+        int minrow=m;
+        int mincol=n;
+        for(auto op:ops){
+            minrow=min(minrow,op[0]);
+            mincol=min(mincol,op[1]);
+        }
+        return minrow*mincol;
+
+    }
+};
